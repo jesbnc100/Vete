@@ -7,10 +7,7 @@
 
 UPDATE public.tenants
 SET
-    subscription_tier = 'profesional',
-    is_trial = false,
-    subscription_started_at = '2024-01-01',
-    subscription_expires_at = '2030-12-31',
-    billing_cycle = 'annual',
+    plan = 'professional',
+    plan_expires_at = '2030-12-31',
     updated_at = NOW()
 WHERE id = 'adris';

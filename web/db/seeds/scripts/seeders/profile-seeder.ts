@@ -275,7 +275,6 @@ export class ProfileSeeder {
         email: profile.email,
         phone: profile.phone,
         role: profile.role,
-        onboarding_completed: true, // Skip onboarding for demo accounts
         created_at: new Date().toISOString(),
         updated_at: new Date().toISOString(),
       })
